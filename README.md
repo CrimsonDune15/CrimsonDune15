@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello, I'm CrimsonDune15 🌊
 
-<!--
-**CrimsonDune15/CrimsonDune15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer who loves guitar and game dev
 
-Here are some ideas to get you started:
+> Building one commit at a time. | Frontend developer · OCaml 🪐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+`Go` · `TypeScript` · `Rust & WebAssembly` · `Java` · `C#` · `Python & PyTorch`.
+
+**What do you do?**
+I'm a software engineer. Making bits behave. Based in Raleigh.
+
+**What do you do outside of code?**
+Never far from fermentation. Happiest with a coffee and a blank page.
+
+**Any fun fact?**
+My side projects have side projects.
+
+_Feel free to reach out if something here resonates._
